@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "14114554335",
+    "project_id": "moneysplitter-754a0",
+    "storage_bucket": "moneysplitter-754a0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14114554335:android:f41ec44b8297b928e9046a",
+        "android_client_info": {
+          "package_name": "com.example.money_splitter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "14114554335-nehfk8laninsv0evo8meje6d95aam123.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.money_splitter",
+            "certificate_hash": "e17570c89d5992a921543daa991757d60b13fae0"
+          }
+        },
+        {
+          "client_id": "14114554335-2kh6kovikad5hg5f81tgs824c4qbec5r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLm_8DFhnY32_c5I577BtqI4OLehruDUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "14114554335-2kh6kovikad5hg5f81tgs824c4qbec5r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "14114554335-h68q88emq6oah4ifat80kmbgip7tsuh2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.moneySplitter"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

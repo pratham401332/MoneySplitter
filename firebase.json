@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "moneysplitter-754a0",
+          "appId": "1:14114554335:android:f41ec44b8297b928e9046a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "moneysplitter-754a0",
+          "configurations": {
+            "android": "1:14114554335:android:f41ec44b8297b928e9046a",
+            "ios": "1:14114554335:ios:ceead8d4dbe8efb8e9046a",
+            "macos": "1:14114554335:ios:ceead8d4dbe8efb8e9046a",
+            "web": "1:14114554335:web:31f92d5b4521b6e7e9046a",
+            "windows": "1:14114554335:web:601214d1ab2d246de9046a"
+          }
+        }
+      }
+    }
+  }
+}
